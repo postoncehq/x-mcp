@@ -1,5 +1,5 @@
 {
-  "name": "x-mcp",
+  "name": "postonce-x",
   "version": "0.1.0",
   "description": "X (Twitter) MCP server and skills: write, publish and schedule X (Twitter) posts with images, GIFs and video through X's official API, via PostOnce.",
   "author": {
@@ -17,7 +17,7 @@
     "postonce"
   ],
   "icon": "./.claude-plugin/icon.png",
-  "displayName": "X MCP",
+  "displayName": "PostOnce for X",
   "privacyPolicyUrl": "https://postonce.to/privacy-policy",
   "termsOfServiceUrl": "https://postonce.to/tos",
   "supportUrl": "https://postonce.to/contact",
