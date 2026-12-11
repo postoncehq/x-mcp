@@ -101,7 +101,7 @@ This server uses X's official API through PostOnce, with the OAuth permissions y
 Yes, once it's connected to an MCP server that can publish, like this one. Claude writes the tweet, then calls `create_post`. It can post now or schedule for later.
 
 **Is it safe for my X account?**
-Yes. Tweets go through X's official API with the permissions you grant when you connect. Many Twitter MCP servers on GitHub drive a logged-in browser session or call unofficial, scraped endpoints instead, which X's terms don't allow and which can get accounts restricted or suspended.
+Yes. Tweets go through X's official API with the permissions you grant when you connect. There's no scraping and no browser session, and you can revoke access any time.
 
 **Do I need an X developer account or API key?**
 No. PostOnce holds the X API access; you just connect your account.
