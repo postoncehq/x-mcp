@@ -49,7 +49,7 @@ For a 4,000-character account, only go long when the idea needs it. The timeline
 
 ## Media
 
-Suggest one visual when it helps: a screenshot, chart or short clip. X takes up to 4 images (JPEG, PNG or WEBP, 5 MB each), or 1 GIF (up to 15 MB), or 1 video (MP4, up to 512 MB; up to 2 minutes unless the account has Premium). Don't mix types. GIFs can't go through `create_upload_url`; pass a public GIF URL instead.
+Suggest one visual when it helps: a screenshot, chart or short clip. X takes up to 4 images (JPEG, PNG or WEBP, 5 MB each), or 1 GIF (up to 15 MB), or 1 video (MP4, up to 512 MB; up to 20 minutes unless the account has Premium). Don't mix types. GIFs can't go through `create_upload_url`; pass a public GIF URL instead.
 
 ## Output
 

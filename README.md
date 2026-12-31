@@ -34,7 +34,7 @@ Full setup guide with examples: [postonce.to/mcp/x](https://postonce.to/mcp/x?ut
 | --- | --- |
 | Publish a tweet now (up to 280 characters, or 4,000 if the account had X Premium when you connected it) | `create_post` on your connected X account |
 | Schedule a tweet for later | `create_post` with `publish_at` |
-| Post up to 4 images, or 1 GIF, or 1 video (up to 2 minutes without Premium) | `create_upload_url`, upload, then `create_post` with `media` |
+| Post up to 4 images, or 1 GIF, or 1 video (up to 20 minutes without Premium) | `create_upload_url`, upload, then `create_post` with `media` |
 | Save a draft to finish later | `create_draft` |
 | Check whether a tweet went out, and get its URL | `get_post` |
 | Change or cancel a scheduled tweet | `update_post`, `cancel_post` |
