@@ -40,7 +40,7 @@ Plan a run of tweets, write every one, and schedule them once the user approves.
 
 Draft each tweet with the `x-tweet-generator` rules: line 1 carries it, one idea, 0–1 hashtags, within the limit (count emoji as 2). Text over the limit is cut off at publish. Note any media each slot needs: up to 4 images, or 1 GIF (by public URL), or 1 video (up to 20 minutes without Premium).
 
-This server can't publish threads, replies, quote posts or polls, so don't put those in the calendar as scheduled items. A thread slot becomes a lead post plus a note for the user to add replies by hand.
+This server can schedule threads: the first post is `content` and the rest go in `comments`. It can't reply to other people, quote posts or run polls, so don't put those in the calendar as scheduled items.
 
 ## Output
 

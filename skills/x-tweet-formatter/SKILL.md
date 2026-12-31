@@ -40,7 +40,7 @@ When the text is over the limit, offer the choices in this order:
 
 1. **Tighten.** Cut filler words, repeated ideas and throat-clearing openers. Show what was removed.
 2. **Split into standalone tweets.** Each one must make sense alone; schedule them separately.
-3. **Thread.** Use `x-thread-generator`. The MCP can't publish reply chains, so that skill explains the ways to ship it.
+3. **Thread.** Use `x-thread-generator`. It writes the thread and publishes it as a reply chain.
 4. **Long post.** Only for X Premium accounts, up to 4,000.
 
 Never split mid-sentence or mid-list, and never add "(1/2)" to text that will be posted as separate standalone tweets.

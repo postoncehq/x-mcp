@@ -35,12 +35,13 @@ Full setup guide with examples: [postonce.to/mcp/x](https://postonce.to/mcp/x?ut
 | Publish a tweet now (up to 280 characters, or 4,000 if the account had X Premium when you connected it) | `create_post` on your connected X account |
 | Schedule a tweet for later | `create_post` with `publish_at` |
 | Post up to 4 images, or 1 GIF, or 1 video (up to 20 minutes without Premium) | `create_upload_url`, upload, then `create_post` with `media` |
+| Publish a thread | `create_post` with the first tweet as `content` and up to 25 more in `comments`, in order |
 | Save a draft to finish later | `create_draft` |
 | Check whether a tweet went out, and get its URL | `get_post` |
 | Change or cancel a scheduled tweet | `update_post`, `cancel_post` |
 | Post the same thing to X and other platforms | Add more targets to `create_post` (LinkedIn, Instagram, TikTok, YouTube, Threads, Facebook, Pinterest, Bluesky) |
 
-Not supported: threads as reply chains, replies, quote posts, polls, reading your timeline or mentions, analytics, DMs, and editing or deleting tweets that are already published. Text over the character limit is cut off, not rejected, so keep each post within it. This server publishes; it doesn't browse X for you.
+Not supported: replying to other people's posts, quote posts, polls, reading your timeline or mentions, analytics, DMs, and editing or deleting tweets that are already published. Text over the character limit is cut off, not rejected, so keep each post within it. This server publishes; it doesn't browse X for you.
 
 ## What the server's tools can do
 
@@ -86,7 +87,7 @@ Step-by-step: [Claude Code](https://postonce.to/integrations/claude-code?utm_sou
 | Skill | What it does |
 | --- | --- |
 | [`x-tweet-generator`](skills/x-tweet-generator/SKILL.md) | Writes single tweets in your voice: a first line that earns the stop, one idea, within 280 characters (or 4,000 for Premium accounts). |
-| [`x-thread-generator`](skills/x-thread-generator/SKILL.md) | Turns a topic, blog post or transcript into a 5–15 post Twitter thread, then gives you a way to publish it that actually works with this server. |
+| [`x-thread-generator`](skills/x-thread-generator/SKILL.md) | Turns a topic, blog post or transcript into a 5–15 post Twitter thread, then publishes it as a thread, one long post or standalone tweets. |
 | [`x-bio-generator`](skills/x-bio-generator/SKILL.md) | Writes a 160-character X (Twitter) bio, display name and pinned tweet idea for you to paste into your profile. |
 | [`x-tweet-formatter`](skills/x-tweet-formatter/SKILL.md) | Formats tweets: line breaks, Unicode bold and italic (with their accessibility and search costs), and splitting text that's over the limit. |
 | [`x-content-calendar`](skills/x-content-calendar/SKILL.md) | Plans 1–4 weeks of tweets from your goals or a source you want to repurpose, drafts each one and schedules them on approval. |
@@ -107,7 +108,7 @@ Yes. Tweets go through X's official API with the permissions you grant when you 
 No. PostOnce holds the X API access; you just connect your account.
 
 **Can it post Twitter threads?**
-Not as a reply chain. The `x-thread-generator` skill still writes the thread, then offers three ways to ship it: publish the first post and paste the rest as replies yourself, collapse it into one long post if your account has X Premium, or schedule the parts as standalone tweets over several days.
+Yes. `create_post` publishes the first tweet and then up to 25 more as a reply chain, in order. The `x-thread-generator` skill writes the thread, and can also turn it into one long post if your account has X Premium, or standalone tweets over several days.
 
 **Can it post long tweets?**
 Yes, up to 4,000 characters if your account had X Premium (blue check) when you connected it to PostOnce. Otherwise the limit is 280. If you subscribe to Premium later, reconnect the account.
